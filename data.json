@@ -229998,5 +229998,15 @@
     "Cuisine": 23,
     "Chambre de Lilou": 20.73,
     "Salon": 21.16
+  },
+  {
+    "Heure": "2026-12-25T10:18:00.000Z",
+    "Paris": 10.9,
+    "Bureau": 21.5,
+    "Chambre": 21.3,
+    "SdB": 22.3,
+    "Cuisine": 22.5,
+    "Chambre de Lilou": 20.74,
+    "Salon": 21.13
   }
 ]
